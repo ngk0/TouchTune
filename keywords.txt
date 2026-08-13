@@ -1,0 +1,47 @@
+#######################################
+# Syntax Coloring Map For TouchTune
+#######################################
+
+#######################################
+# Datatypes (KEYWORD1)
+#######################################
+
+TouchTune	KEYWORD1
+TTCal	KEYWORD1
+TTStatus	KEYWORD1
+
+#######################################
+# Methods and Functions (KEYWORD2)
+#######################################
+
+begin	KEYWORD2
+startCalibration	KEYWORD2
+addSample	KEYWORD2
+samplesPending	KEYWORD2
+commitTarget	KEYWORD2
+discardSamples	KEYWORD2
+currentTarget	KEYWORD2
+targetCount	KEYWORD2
+targetPosition	KEYWORD2
+map	KEYWORD2
+ready	KEYWORD2
+calibration	KEYWORD2
+setCalibration	KEYWORD2
+clear	KEYWORD2
+rmsError	KEYWORD2
+maxError	KEYWORD2
+setRotation	KEYWORD2
+report	KEYWORD2
+drawCalibrationScreen	KEYWORD2
+
+#######################################
+# Constants (LITERAL1)
+#######################################
+
+TT_MORE	LITERAL1
+TT_DONE	LITERAL1
+TT_NO_SAMPLES	LITERAL1
+TT_DEGENERATE	LITERAL1
+TT_CAL_MAGIC	LITERAL1
+TT_CAL_VERSION	LITERAL1
+TT_MAX_POINTS	LITERAL1
